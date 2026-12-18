@@ -1,0 +1,7 @@
+{
+  "confidence_threshold": 0.7,
+  "test_base_accuracy": 0.8575,
+  "test_auto_routed_coverage": 0.9001,
+  "test_auto_routed_accuracy": 0.9013,
+  "mcnemar_p_value": 4.0247741822193076e-06
+}
