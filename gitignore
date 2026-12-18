@@ -1,0 +1,16 @@
+# Large datasets & trained model weights (exceed GitHub size limits)
+data/
+models/
+*.csv
+*.pkl
+*.safetensors
+*.bin
+*.pt
+*.npy
+
+# Python / Jupyter / OS clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+roberta_checkpoints/
